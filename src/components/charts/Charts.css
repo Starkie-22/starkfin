@@ -1,0 +1,35 @@
+.chart-tooltip {
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  box-shadow: var(--shadow-md);
+  font-family: var(--font-body);
+  min-width: 140px;
+}
+
+.chart-tooltip-label {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: var(--space-2);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.chart-tooltip-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  font-size: var(--text-xs);
+  padding: 2px 0;
+}
+
+.chart-tooltip-name {
+  color: var(--color-text-muted);
+}
+.chart-tooltip-value {
+  font-weight: 600;
+  color: var(--color-text);
+}
